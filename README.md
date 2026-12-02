@@ -25,7 +25,8 @@
 <em><sub>𝓞omfs ₊⊹</sub></em><sub>　::　</sub>
 <a href="https://github.com/infinitesources"><em><sub>𑣲 salmon</sub></em></a>ㅤ
 <a href="https://github.com/slpyJJ"><em><sub>𑣲 jj</sub></em></a>ㅤ
-<a href="https://github.com/NikaMokochi"><em><sub>𑣲 nika</sub></em>
+<a href="https://github.com/NikaMokochi"><em><sub>𑣲 nika</sub></em></a>ㅤ
+<a href="https://github.com/ANTlHERO"><em><sub>𑣲 tams</sub></em>
 </p>
 
 <p>
